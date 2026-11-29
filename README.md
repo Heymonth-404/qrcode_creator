@@ -1,4 +1,4 @@
-✨ QR STUDIO
+</b✨ QR STUDIO</b>
 
 CREATE. CUSTOMIZE. SCAN.
 
