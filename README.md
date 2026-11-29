@@ -151,7 +151,7 @@ qrcode_creator/
 
 ### Custom Colour QR Code
 
-![Custom colour QR code](screenshots/qr-studio-custom-colors.png)
+![Custom colour QR code](screenshots/qrstudiocolor.png)
 
 ## Future Improvements
 
