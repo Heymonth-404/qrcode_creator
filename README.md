@@ -46,7 +46,7 @@ Feature| Description
 
 01. Homepage
 
-[QR Studio Homepage](screenshots/screenshots/Screenshot_20261129_193234_Chrome.jpg)
+[QR Studio Homepage](screenshots/Screenshot_20261129_193234_Chrome.jpg)
 
 02. Generated QR Code
 
