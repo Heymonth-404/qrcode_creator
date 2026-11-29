@@ -1,1 +1,1 @@
-pip install "qrcode[pil]"
+qrcode[pil]
