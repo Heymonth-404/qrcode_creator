@@ -22,7 +22,7 @@ def generate_qr():
     foreground = data.get("foreground", "#000000")
     background = data.get("background", "#FFFFFF")
     size = data.get("size", 10)
-    correction = data.get("correction", "M")
+    correction = data.get("correction", "H")
 
     if not text:
         return jsonify({"error": "Please enter some text"}), 400
