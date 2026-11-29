@@ -12,7 +12,8 @@ import re
 
 app = Flask(__name__)
 
-@app.route("/", methods=["POST"])
+@app.route("/api/", methods=["POST"])
+@app.route("/api", methods=["POST"])
 def generate_qr():
 
     data = request.get_json(silent=True) or {}
