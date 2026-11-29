@@ -1,163 +1,179 @@
-</b✨ QR STUDIO</b>
+**# QR Studio**
 
-CREATE. CUSTOMIZE. SCAN.
-
-Your information. Your colours. Your QR.
+**A simple, customizable QR code generator built with Flask and JavaScript.**
 
 <p align="center">
   <a href="https://qrcodehk.vercel.app/">
-    <img src="https://img.shields.io/badge/LIVE%20DEMO-Visit%20QR%20Studio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Live%20Demo-Visit%20QR%20Studio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Visit the live demo">
   </a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>---
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</p>
 
-🚀 ABOUT THE PROJECT
+QR Studio lets users create QR codes from text or URLs, customize colours, select error-correction levels, preview the result, and download it as a PNG.
 
-QR Studio is a customizable QR Code Generator built with Python, Flask, HTML, CSS, and JavaScript.
+## Table of Contents
 
-It allows users to create QR codes from text and website URLs, customize colours, adjust QR size, select error-correction levels, preview the result, and download it as a PNG image.
+- [Features](#features)
+- [Live Demo](#live-demo)
+- [Technology Stack](#technology-stack)
+- [Getting Started](#getting-started)
+- [Usage](#usage)
+- [Project Structure](#project-structure)
+- [Screenshots](#screenshots)
+- [Future Improvements](#future-improvements)
+- [Developer](#developer)
+- [License](#license)
 
-The goal is to make QR code creation simple, convenient, and creative.
+## Features
 
-🌐 LIVE WEBSITE
+- Generate QR codes from text or website URLs
+- Customize foreground and background colours
+- Adjust QR code dimensions
+- Select error-correction level: L, M, Q, or H
+- Preview QR codes in real time
+- Download generated codes as PNG files
+- Use the responsive interface on desktop or mobile
 
-[🚀 OPEN QR STUDIO](https://qrcodehk.vercel.app/)
+## Live Demo
 
-Try the live application and create your own QR codes!
+Visit the deployed application:
 
----
+**[https://qrcodehk.vercel.app/](https://qrcodehk.vercel.app/)**
 
-🌟 FEATURES
+## Technology Stack
 
-Feature| Description
-⚡ QR Generation| Generate QR codes from text and URLs
-🎨 Custom Colours| Choose QR foreground and background colours
-📐 Size Control| Adjust QR code size
-🛡️ Error Correction| Choose L, M, Q, or H
-👀 Live Preview| View your generated QR code
-📥 PNG Download| Download the generated QR code
-📱 Responsive Interface| Use the website on mobile and desktop
-
----
-
-🖼️ PROJECT SCREENSHOTS
-
-01. Homepage
-
-[QR Studio Homepage](screenshots/Screenshot_20261129_193234_Chrome.jpg)
-
-02. Generated QR Code
-
-"Generated QR Code" (screenshots/qr-studio-generated.png)
-
-03. Custom Colour QR Code
-
-"Custom QR Code" (screenshots/qr-studio-custom-colors.png)
-
----
-
-🛠️ TECHNOLOGY STACK
-
-Frontend
+### Frontend
 
 - HTML5
-  SS3
+- CSS3
 - JavaScript
 
-Backend
+### Backend
 
 - Python
 - Flask
 - qrcode
 - Pillow
 
-Tools & Deployment
+### Deployment and Tools
 
 - GitHub
 - Vercel
 
----
+## Getting Started
 
-⚙️ HOW TO USE
+### Prerequisites
 
-1. Open the QR Studio website.
-2. Enter text or a website URL.
-3. Choose your QR code colour.
-4. Select a background colour.
-5. Adjust the QR size.
-6. Select an error-correction level.
-7. Click Generate QR Code.
-8. Preview and download your QR code.
+- Python 3.9 or later
+- `pip`
 
----
+### Installation
 
-📂 PROJECT STRUCTURE
+1. Clone the repository:
 
-qr-studio/
-│
+```bash
+git clone https://github.com/Heymonth-404/qrcode_creator.git
+cd qrcode_creator
+```
+
+2. Create and activate a virtual environment:
+
+```bash
+python -m venv venv
+```
+
+On macOS or Linux:
+
+```bash
+source venv/bin/bin/activate
+```
+
+On Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+3. Install the dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Start the application:
+
+```bash
+python api/index.py
+```
+
+5. Open `http://localhost:5000` in your browser.
+
+> Update the start command and port if `api/index.py` or the Flask configuration uses different settings.
+
+## Usage
+
+1. Enter text or a website URL.
+2. Choose the foreground and background colours.
+3. Adjust the QR code size.
+4. Select an error-correction level.
+5. Click **Generate QR Code**.
+6. Preview the result and download it as a PNG image.
+
+## Project Structure
+
+```text
+qrcode_creator/
 ├── api/
 │   └── index.py
-│
 ├── public/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-│
 ├── screenshots/
-│   ├── qr-studio-home.png
+│   ├── Screenshot_20261129_193234_Chrome.jpg
 │   ├── qr-studio-generated.png
 │   └── qr-studio-custom-colors.png
-│
 ├── requirements.txt
 └── README.md
+```
+
+## Screenshots
+
+### Homepage
+
+![QR Studio homepage](screenshots/Screenshot_20261129_193234_Chrome.jpg)
+
+### Generated QR Code
+
+![Generated QR code](screenshots/qr-studio-generated.png)
+
+### Custom Colour QR Code
+
+![Custom colour QR code](screenshots/qr-studio-custom-colors.png)
+
+## Future Improvements
+
+- [ ] Integrate logos into QR codes
+- [ ] Add predefined colour themes
+- [ ] Add QR code generation history
+- [ ] Support Wi-Fi QR codes
+- [ ] Support contact QR codes
+- [ ] Add more customization options
+
+## Developer
+
+Developed by **HK**.
+
+First-year CSBS student interested in Python, C programming, problem-solving, and web development.
+
+## License
+
+Add a license to this repository, such as the MIT License, if you want other people to use, modify, and distribute the project.
 
 ---
 
-🔮 FUTURE IMPROVEMENTS
-
-- [ ] QR code logo integration
-- [ ] Predefined colour themes
-- [ ] QR code history
-- [ ] Wi-Fi QR code generation
-- [ ] Contact QR code generation
-- [ ] More customization options
-
----
-
-🎯 WHAT I LEARNED
-
-Through this project, I explored:
-
-- Python programming
-- Flask backend development
-- Frontend and backend integration
-- API communication
-- QR code generation
-- Image processing
-- GitHub and Vercel deployment
-
----
-
-👨‍💻 DEVELOPER
-
-Developed by HK
-
-First-Year CSBS Student | Python | C Programming | Problem Solving | Web Development
-
-This project is part of my journey of learning programming and building practical applications.
-
----
-
-⭐ SUPPORT
-
-If you like QR Studio, consider giving this repository a ⭐ on GitHub!
-
-<p align="center">✨ QR STUDIO
-
-CREATE • CUSTOMIZE • SCAN
-
-Made with Python and creativity.
-
+<p align="center">
+  Made with Python and creativity
 </p>
