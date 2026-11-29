@@ -147,7 +147,7 @@ qrcode_creator/
 
 ### Generated QR Code
 
-![Generated QR code](screenshots/qr-studio (11).png)
+![Generated QR code](screenshots/qrstudio.png)
 
 ### Custom Colour QR Code
 
