@@ -39,9 +39,18 @@ generateBtn.addEventListener("click", async () => {
         });
 
         if (!response.ok) {
-            const error = await response.json();
-            throw new Error(error.error || "QR generation failed");
-        }
+            const contentType = response.headers.get("content-type") || "";
+
+if (contentType.includes("application/json")) {
+    const error = await response.json();
+    throw new Error(error.error || "QR generation failed");
+}
+
+const errorText = await response.text();
+
+throw new Error(
+    "Server error (" + response.status + "). Please check Vercel logs."
+);        }
 
         const blob = await response.blob();
         const imageURL = URL.createObjectURL(blob);
