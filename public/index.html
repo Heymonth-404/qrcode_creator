@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QR Studio - QR Code Generator</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>✨ QR Studio</h2>
+        <p>Generate beautiful QR codes instantly</p>
+    </header>
+
+    <main class="container">
+
+        <section class="generator">
+
+            <h2>Create Your QR Code</h2>
+
+            <label>Enter Text or Website URL</label>
+
+            <textarea
+                id="qrText"
+                placeholder="Enter your website or text here..."
+            ></textarea>
+
+            <div class="settings">
+
+                <div>
+                    <label>QR Colour</label>
+                    <input type="color" id="foreground" value="#000000">
+                </div>
+
+                <div>
+                    <label>Background Colour</label>
+                    <input type="color" id="background" value="#ffffff">
+                </div>
+
+            </div>
+
+            <label>QR Size</label>
+
+            <select id="size">
+                <option value="5">Small</option>
+                <option value="10" selected>Medium</option>
+                <option value="15">Large</option>
+                <option value="20">Extra Large</option>
+            </select>
+
+            <label>Error Correction</label>
+
+            <select id="correction">
+                <option value="L">Low</option>
+                <option value="M" selected>Medium</option>
+                <option value="Q">Quartile</option>
+                <option value="H">High</option>
+            </select>
+
+            <button id="generateBtn">
+                Generate QR Code
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="preview">
+
+            <h2>Your QR Code</h2>
+
+            <div class="qr-box">
+
+                <p id="placeholder">
+                    Your QR code will appear here
+                </p>
+
+                <img id="qrImage" alt="Generated QR Code" hidden>
+
+            </div>
+
+            <a id="downloadBtn" download="qr-studio.png" hidden>
+                Download QR Code
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ using Python and QR Studio</p>
+    </footer>
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
