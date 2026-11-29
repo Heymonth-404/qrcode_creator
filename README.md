@@ -23,7 +23,7 @@ The goal is to make QR code creation simple, convenient, and creative.
 
 🌐 LIVE WEBSITE
 
-"🚀 OPEN QR STUDIO" (https://qrcodehk.vercel.app/)
+[🚀 OPEN QR STUDIO](https://qrcodehk.vercel.app/)
 
 Try the live application and create your own QR codes!
 
@@ -46,7 +46,7 @@ Feature| Description
 
 01. Homepage
 
-"QR Studio Homepage" (screenshots/screenshots/Screenshot_20261129_193234_Chrome.jpg)
+[QR Studio Homepage](screenshots/screenshots/Screenshot_20261129_193234_Chrome.jpg)
 
 02. Generated QR Code
 
@@ -63,7 +63,7 @@ Feature| Description
 Frontend
 
 - HTML5
-- CSS3
+  SS3
 - JavaScript
 
 Backend
