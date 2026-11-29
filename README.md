@@ -143,7 +143,7 @@ qrcode_creator/
 
 ### Homepage
 
-![QR Studio homepage](screenshots/Screenshot_20261129_193234_Chrome.jpg)
+![QR Studio homepage](screenshots/Screenshot_20261129_195636_Chrome.jpg)
 
 ### Generated QR Code
 
