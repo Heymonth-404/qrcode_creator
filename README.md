@@ -170,10 +170,10 @@ First-year CSBS student interested in Python, C programming, problem-solving, an
 
 ## License
 
-Add a license to this repository, such as the MIT License, if you want other people to use, modify, and distribute the project.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
 <p align="center">
-  Made with Python and creativity
+  This project is licensed under the MIT License.
 </p>
